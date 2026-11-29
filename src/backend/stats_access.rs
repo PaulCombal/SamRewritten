@@ -15,7 +15,7 @@
 
 //! Exporting `SteamAppId` is what registers the process as *running* the app,
 //! which is what makes the user appear in-game. `Stealth` never sets it and
-//! drives `IClientUserStats` instead, passing the app as a `CGameID` per call.
+//! drives `IClientUserStats` instead, passing the app id per call.
 
 use crate::backend::connected_steam::ConnectedSteam;
 use crate::backend::local_config;

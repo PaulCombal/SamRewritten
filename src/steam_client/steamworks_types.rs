@@ -216,8 +216,9 @@ pub enum EResult {
 // Steam packs its callback structs to 4 bytes on Linux and macOS but to 8 on
 // Windows (`VALVE_CALLBACK_PACK_SMALL` against `_LARGE`).
 
-// Not a callback: the SDK packs this one to 8 on every platform.
-#[repr(C)]
+// Not a callback, but the SDK still packs it like one.
+#[cfg_attr(windows, repr(C, packed(8)))]
+#[cfg_attr(not(windows), repr(C, packed(4)))]
 pub struct LeaderboardEntry_t {
     pub m_steamIDUser: CSteamID,
     pub m_nGlobalRank: c_int,
@@ -434,14 +435,6 @@ pub enum ECheckFileSignature {
 #[derive(Copy, Clone, PartialEq, Eq, Debug)]
 pub struct CGameID {
     m_ulGameID: u64,
-}
-
-impl CGameID {
-    pub const fn from_app_id(app_id: AppId_t) -> Self {
-        Self {
-            m_ulGameID: (app_id as u64) & 0x00ff_ffff,
-        }
-    }
 }
 
 #[repr(C)]
