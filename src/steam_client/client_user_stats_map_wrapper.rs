@@ -15,12 +15,12 @@
 
 use crate::steam_client::client_engine_wrapper::ClientEngineInner;
 use crate::steam_client::client_user_stats_map_vtable::{
-    ClientUserStatsMapMethods, IClientUserStatsMap,
+    Bound, ClientUserStatsMapMethods, IClientUserStatsMap,
 };
 use crate::steam_client::create_client::{api_call_result_fetcher, callback_pump};
 use crate::steam_client::steamworks_types::{
-    AppId_t, CSteamID, HSteamPipe, SteamAPICall_t, SteamAPICallCompleted_t, SteamCallbackMessage,
-    UserStatsReceived_t,
+    AppId_t, CGameID, CSteamID, HSteamPipe, SteamAPICall_t, SteamAPICallCompleted_t,
+    SteamCallbackMessage, UserStatsReceived_t,
 };
 use crate::steam_client::wrapper_types::{SteamCallbackId, SteamClientError};
 use std::ffi::CString;
@@ -39,12 +39,27 @@ struct ClientUserStatsMapInner {
     pipe: HSteamPipe,
 }
 
-fn available<F>(method: Option<F>, name: &str) -> Result<F, SteamClientError> {
+fn available<F>(method: Option<Bound<F>>, name: &str) -> Result<Bound<F>, SteamClientError> {
     method.ok_or_else(|| {
         SteamClientError::InterfaceCreationFailed(format!(
             "IClientUserStatsMap::{name} (unsupported Steam client version)"
         ))
     })
+}
+
+/// Calls a resolved method with `[args before the game]`, the app, then the rest,
+/// passing the app the way this Steam client expects it.
+macro_rules! call {
+    ($self:ident, $method:ident, [$($pre:expr),*], $app_id:expr $(, $arg:expr)* $(,)?) => {{
+        let bound = available($self.inner.methods.$method, stringify!($method))?;
+        let game_id = CGameID::from_app_id($app_id);
+        (bound.call)(
+            $self.inner.ptr,
+            $($pre,)*
+            bound.game_arg.encode($app_id, &game_id)
+            $(, $arg)*
+        )
+    }};
 }
 
 impl ClientUserStatsMap {
@@ -168,33 +183,15 @@ impl ClientUserStatsMap {
     }
 
     pub fn request_current_stats(&self, app_id: AppId_t) -> Result<bool, SteamClientError> {
-        unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(
-                vt.request_current_stats,
-                "request_current_stats",
-            )?)(self.inner.ptr, app_id, 0))
-        }
+        unsafe { Ok(call!(self, request_current_stats, [], app_id, 0)) }
     }
 
     pub fn get_num_achievements(&self, app_id: AppId_t) -> Result<u32, SteamClientError> {
-        unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(
-                vt.get_num_achievements,
-                "get_num_achievements",
-            )?)(self.inner.ptr, app_id))
-        }
+        unsafe { Ok(call!(self, get_num_achievements, [], app_id)) }
     }
 
     pub fn get_num_achieved_achievements(&self, app_id: AppId_t) -> Result<u32, SteamClientError> {
-        unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(
-                vt.get_num_achieved_achievements,
-                "get_num_achieved_achievements",
-            )?)(self.inner.ptr, app_id))
-        }
+        unsafe { Ok(call!(self, get_num_achieved_achievements, [], app_id)) }
     }
 
     pub fn request_user_stats(
@@ -202,14 +199,7 @@ impl ClientUserStatsMap {
         steam_id: CSteamID,
         app_id: AppId_t,
     ) -> Result<SteamAPICall_t, SteamClientError> {
-        unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(vt.request_user_stats, "request_user_stats")?)(
-                self.inner.ptr,
-                steam_id,
-                app_id,
-            ))
-        }
+        unsafe { Ok(call!(self, request_user_stats, [steam_id], app_id)) }
     }
 
     pub fn get_user_achievement_and_unlock_time(
@@ -219,23 +209,23 @@ impl ClientUserStatsMap {
         achievement_name: &str,
     ) -> Result<(bool, u32), SteamClientError> {
         let name = CString::new(achievement_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            let mut achieved = false;
-            let mut unlock_time = 0u32;
-            let ok = (available(vt.get_user_achievement, "get_user_achievement")?)(
-                self.inner.ptr,
-                steam_id,
+        let mut achieved = false;
+        let mut unlock_time = 0u32;
+        let ok = unsafe {
+            call!(
+                self,
+                get_user_achievement,
+                [steam_id],
                 app_id,
                 name.as_ptr(),
                 &mut achieved,
-                &mut unlock_time,
-            );
-            if ok {
-                Ok((achieved, unlock_time))
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+                &mut unlock_time
+            )
+        };
+        if ok {
+            Ok((achieved, unlock_time))
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
@@ -245,22 +235,23 @@ impl ClientUserStatsMap {
         achievement_name: &str,
     ) -> Result<(bool, u32), SteamClientError> {
         let name = CString::new(achievement_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            let mut achieved = false;
-            let mut unlock_time = 0u32;
-            let ok = (available(vt.get_achievement, "get_achievement")?)(
-                self.inner.ptr,
+        let mut achieved = false;
+        let mut unlock_time = 0u32;
+        let ok = unsafe {
+            call!(
+                self,
+                get_achievement,
+                [],
                 app_id,
                 name.as_ptr(),
                 &mut achieved,
-                &mut unlock_time,
-            );
-            if ok {
-                Ok((achieved, unlock_time))
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+                &mut unlock_time
+            )
+        };
+        if ok {
+            Ok((achieved, unlock_time))
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
@@ -270,17 +261,10 @@ impl ClientUserStatsMap {
         achievement_name: &str,
     ) -> Result<(), SteamClientError> {
         let name = CString::new(achievement_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            if (available(vt.set_achievement, "set_achievement")?)(
-                self.inner.ptr,
-                app_id,
-                name.as_ptr(),
-            ) {
-                Ok(())
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        if unsafe { call!(self, set_achievement, [], app_id, name.as_ptr()) } {
+            Ok(())
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
@@ -290,53 +274,30 @@ impl ClientUserStatsMap {
         achievement_name: &str,
     ) -> Result<(), SteamClientError> {
         let name = CString::new(achievement_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            if (available(vt.clear_achievement, "clear_achievement")?)(
-                self.inner.ptr,
-                app_id,
-                name.as_ptr(),
-            ) {
-                Ok(())
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        if unsafe { call!(self, clear_achievement, [], app_id, name.as_ptr()) } {
+            Ok(())
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
     pub fn get_stat_i32(&self, app_id: AppId_t, stat_name: &str) -> Result<i32, SteamClientError> {
         let name = CString::new(stat_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            let mut value = 0i32;
-            if (available(vt.get_stat_i32, "get_stat_i32")?)(
-                self.inner.ptr,
-                app_id,
-                name.as_ptr(),
-                &mut value,
-            ) {
-                Ok(value)
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        let mut value = 0i32;
+        if unsafe { call!(self, get_stat_i32, [], app_id, name.as_ptr(), &mut value) } {
+            Ok(value)
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
     pub fn get_stat_f32(&self, app_id: AppId_t, stat_name: &str) -> Result<f32, SteamClientError> {
         let name = CString::new(stat_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            let mut value = 0f32;
-            if (available(vt.get_stat_f32, "get_stat_f32")?)(
-                self.inner.ptr,
-                app_id,
-                name.as_ptr(),
-                &mut value,
-            ) {
-                Ok(value)
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        let mut value = 0f32;
+        if unsafe { call!(self, get_stat_f32, [], app_id, name.as_ptr(), &mut value) } {
+            Ok(value)
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
@@ -349,18 +310,10 @@ impl ClientUserStatsMap {
         value: i32,
     ) -> Result<i32, SteamClientError> {
         let name = CString::new(stat_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            if (available(vt.set_stat_i32, "set_stat_i32")?)(
-                self.inner.ptr,
-                app_id,
-                name.as_ptr(),
-                value,
-            ) {
-                Ok(value)
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        if unsafe { call!(self, set_stat_i32, [], app_id, name.as_ptr(), value) } {
+            Ok(value)
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
@@ -371,29 +324,15 @@ impl ClientUserStatsMap {
         value: f32,
     ) -> Result<f32, SteamClientError> {
         let name = CString::new(stat_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            if (available(vt.set_stat_f32, "set_stat_f32")?)(
-                self.inner.ptr,
-                app_id,
-                name.as_ptr(),
-                value,
-            ) {
-                Ok(value)
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        if unsafe { call!(self, set_stat_f32, [], app_id, name.as_ptr(), value) } {
+            Ok(value)
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 
     pub fn store_stats(&self, app_id: AppId_t) -> Result<bool, SteamClientError> {
-        unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(vt.store_stats, "store_stats")?)(
-                self.inner.ptr,
-                app_id,
-            ))
-        }
+        unsafe { Ok(call!(self, store_stats, [], app_id)) }
     }
 
     pub fn reset_all_stats(
@@ -401,14 +340,7 @@ impl ClientUserStatsMap {
         app_id: AppId_t,
         achievements_too: bool,
     ) -> Result<bool, SteamClientError> {
-        unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(vt.reset_all_stats, "reset_all_stats")?)(
-                self.inner.ptr,
-                app_id,
-                achievements_too,
-            ))
-        }
+        unsafe { Ok(call!(self, reset_all_stats, [], app_id, achievements_too)) }
     }
 
     pub fn request_global_achievement_percentages(
@@ -416,11 +348,12 @@ impl ClientUserStatsMap {
         app_id: AppId_t,
     ) -> Result<SteamAPICall_t, SteamClientError> {
         unsafe {
-            let vt = &self.inner.methods;
-            Ok((available(
-                vt.request_global_achievement_percentages,
-                "request_global_achievement_percentages",
-            )?)(self.inner.ptr, app_id))
+            Ok(call!(
+                self,
+                request_global_achievement_percentages,
+                [],
+                app_id
+            ))
         }
     }
 
@@ -430,18 +363,20 @@ impl ClientUserStatsMap {
         achievement_name: &str,
     ) -> Result<f32, SteamClientError> {
         let name = CString::new(achievement_name).map_err(|_| SteamClientError::UnknownError)?;
-        unsafe {
-            let vt = &self.inner.methods;
-            let mut percent = 0f32;
-            if (available(
-                vt.get_achievement_achieved_percent,
-                "get_achievement_achieved_percent",
-            )?)(self.inner.ptr, app_id, name.as_ptr(), &mut percent)
-            {
-                Ok(percent)
-            } else {
-                Err(SteamClientError::UnknownError)
-            }
+        let mut percent = 0f32;
+        if unsafe {
+            call!(
+                self,
+                get_achievement_achieved_percent,
+                [],
+                app_id,
+                name.as_ptr(),
+                &mut percent
+            )
+        } {
+            Ok(percent)
+        } else {
+            Err(SteamClientError::UnknownError)
         }
     }
 }

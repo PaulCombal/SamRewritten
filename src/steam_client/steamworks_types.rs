@@ -437,6 +437,14 @@ pub struct CGameID {
     m_ulGameID: u64,
 }
 
+impl CGameID {
+    pub const fn from_app_id(app_id: AppId_t) -> Self {
+        Self {
+            m_ulGameID: (app_id as u64) & 0x00ff_ffff,
+        }
+    }
+}
+
 #[repr(C)]
 #[derive(Copy, Clone)] // `Copy` and `Clone` are often necessary for structs containing unions.
 pub union SteamNetworkingIdentityUnion {
