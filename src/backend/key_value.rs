@@ -273,13 +273,27 @@ impl KeyValue {
                 "EOF reading null-terminated string",
             )));
         }
-        // Drop the trailing null, then decode as UTF-8.
         if buf.last() == Some(&b'\0') {
             buf.pop();
         }
-        String::from_utf8(buf)
-            .map_err(|e| KeyValueError::Format(format!("invalid utf-8 in string: {e}")))
+        // Some older schemas carry legacy Windows-1252 strings (#104).
+        Ok(String::from_utf8(buf).unwrap_or_else(|e| decode_windows_1252(e.as_bytes())))
     }
+}
+
+fn decode_windows_1252(bytes: &[u8]) -> String {
+    const HIGH: [char; 32] = [
+        '€', '\u{81}', '‚', 'ƒ', '„', '…', '†', '‡', 'ˆ', '‰', 'Š', '‹', 'Œ', '\u{8d}', 'Ž',
+        '\u{8f}', '\u{90}', '‘', '’', '“', '”', '•', '–', '—', '˜', '™', 'š', '›', 'œ', '\u{9d}',
+        'ž', 'Ÿ',
+    ];
+    bytes
+        .iter()
+        .map(|&b| match b {
+            0x80..=0x9f => HIGH[(b - 0x80) as usize],
+            _ => b as char,
+        })
+        .collect()
 }
 
 impl fmt::Display for KeyValue {
@@ -293,5 +307,48 @@ impl fmt::Display for KeyValue {
         }
 
         write!(f, "{} = {}", self.name, self.as_string(""))
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn read(bytes: &[u8]) -> String {
+        KeyValue::read_string_unicode(&mut Cursor::new(bytes)).unwrap()
+    }
+
+    #[test]
+    fn keeps_valid_utf8() {
+        assert_eq!(read(b"Besch\xc3\xbctzerinstinkt\0"), "Beschützerinstinkt");
+    }
+
+    #[test]
+    fn falls_back_to_windows_1252() {
+        assert_eq!(read(b"Besch\xfctzerinstinkt\0"), "Beschützerinstinkt");
+        assert_eq!(read(b"\x93Quote\x94 \x80\0"), "“Quote” €");
+    }
+
+    #[test]
+    fn loads_schema_with_legacy_localized_name() {
+        let mut data = vec![0u8];
+        data.extend_from_slice(b"ACH\0");
+        for (lang, name) in [
+            (&b"english"[..], &b"Protector"[..]),
+            (b"german", b"Besch\xfctzer"),
+        ] {
+            data.push(1);
+            data.extend_from_slice(lang);
+            data.push(0);
+            data.extend_from_slice(name);
+            data.push(0);
+        }
+        data.extend_from_slice(&[8, 8]);
+
+        let mut kv = KeyValue::root();
+        kv.read_as_binary(&mut Cursor::new(data)).unwrap();
+        let ach = kv.get("ACH");
+        assert_eq!(ach.get("english").as_string(""), "Protector");
+        assert_eq!(ach.get("german").as_string(""), "Beschützer");
     }
 }
