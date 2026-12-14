@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: SamRewritten\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-29 16:56+0100\n"
-"PO-Revision-Date: 2026-12-14 10:59+0000\n"
+"PO-Revision-Date: 2026-12-14 11:10+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: none\n"
 "Language: id\n"
@@ -439,7 +439,7 @@ msgstr "Acak"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:132
 msgid "Target"
-msgstr "Target"
+msgstr "Sasaran"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:136
 msgid "Spread over"
@@ -558,7 +558,7 @@ msgstr "Sembunyikan game yang belum pernah dijalankan"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:81
 msgid "Only currently idling"
-msgstr "Hanya game yang sedang idle"
+msgstr "Hanya game yang berjalan di latar belakang"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:87
 msgid "Hide hidden in Steam"
@@ -1349,7 +1349,7 @@ msgstr "Ya, atur ulang"
 
 #: src/gui_frontend/widgets/steam_app_card.rs:112
 msgid "Idle"
-msgstr "Idle"
+msgstr "Di latar belakang"
 
 #: src/gui_frontend/widgets/steam_app_card.rs:136
 msgid "Manage"
