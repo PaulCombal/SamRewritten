@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: SamRewritten\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-29 16:56+0100\n"
-"PO-Revision-Date: 2026-12-14 11:10+0000\n"
+"PO-Revision-Date: 2026-12-14 11:11+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: none\n"
 "Language: id\n"
@@ -519,7 +519,7 @@ msgstr "Coba lagi"
 #: src/gui_frontend/app_list_view/mod.rs:464
 #: src/gui_frontend/app_list_view/mod.rs:1770
 msgid "Name or AppId (Ctrl+K)"
-msgstr "Nama atau ID Aplikasi (Ctrl+K)"
+msgstr "Nama atau ID aplikasi (Ctrl+K)"
 
 #: src/gui_frontend/app_list_view/mod.rs:499
 msgid "Show or hide the sidebar"
@@ -1318,12 +1318,12 @@ msgstr ""
 #: src/gui_frontend/app_list_view/refresh_actions.rs:156
 msgid "No apps found on your account. Search for App Id to get started."
 msgstr ""
-"Tidak ada aplikasi yang ditemukan di akun Anda. Cari berdasarkan ID Aplikasi "
+"Tidak ada aplikasi yang ditemukan di akun Anda. Cari berdasarkan ID aplikasi "
 "untuk memulai."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:173
 msgid "No results. Check for spelling mistakes or try typing an App Id."
-msgstr "Tidak ada hasil. Periksa ejaan atau coba masukkan ID Aplikasi."
+msgstr "Tidak ada hasil. Periksa ejaan atau coba masukkan ID aplikasi."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:183
 msgid ""
@@ -1331,7 +1331,7 @@ msgid ""
 "get started."
 msgstr ""
 "Gagal memuat perpustakaan. Periksa koneksi internet Anda. Cari berdasarkan "
-"ID Aplikasi untuk memulai."
+"ID aplikasi untuk memulai."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:469
 msgid "Reset Everything"
