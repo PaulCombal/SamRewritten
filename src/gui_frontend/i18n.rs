@@ -43,6 +43,7 @@ pub const LANGUAGES: &[(&str, &str)] = &[
     ("el", "Ελληνικά"),
     ("it", "Italiano"),
     ("pl", "Polski"),
+    ("id", "Bahasa Indonesia"),
 ];
 
 /// Steam's own language names as they appear in `UserGameStatsSchema_<appid>.bin`,
