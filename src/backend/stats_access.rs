@@ -188,7 +188,16 @@ impl StatsAccess for AppScoped {
     }
 
     fn reset_all_stats(&self, achievements_too: bool) -> Result<bool, SteamClientError> {
-        self.steam.user_stats.reset_all_stats(achievements_too)
+        let reset = self.steam.user_stats.reset_all_stats(achievements_too);
+        // Connecting only loads stats already cached on disk; without them Steam
+        // refuses the reset until it has fetched them.
+        if matches!(reset, Ok(false))
+            && self.steam.user.b_logged_on() != Ok(false)
+            && matches!(self.prime(), Ok(true))
+        {
+            return self.steam.user_stats.reset_all_stats(achievements_too);
+        }
+        reset
     }
 
     fn request_global_percentages(&self) -> Result<bool, SamError> {
