@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: SamRewritten\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-29 16:56+0100\n"
-"PO-Revision-Date: 2026-12-20 17:45+0000\n"
+"PO-Revision-Date: 2026-12-22 07:23+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: none\n"
 "Language: hr\n"
@@ -21,141 +21,175 @@ msgstr ""
 #: src/gui_frontend/ui_components.rs:160 src/gui_frontend/app_view.rs:62
 #: src/gui_frontend/app_list_view/mod.rs:421
 #: src/gui_frontend/app_list_view/refresh_actions.rs:92
+#, fuzzy
 msgid "Loading..."
 msgstr "Učitavanje..."
 
 #: src/gui_frontend/ui_components.rs:191
+#, fuzzy
 msgid "Select all visible apps"
 msgstr "Odaberi sve vidljive aplikacije"
 
 #: src/gui_frontend/ui_components.rs:195
+#, fuzzy
 msgid "Deselect all apps"
 msgstr "Odaberi sve aplikacije"
 
 #: src/gui_frontend/ui_components.rs:199
+#, fuzzy
 msgid "Unlock all in selection"
 msgstr "Otključaj sve u odabiru"
 
 #: src/gui_frontend/ui_components.rs:203
+#, fuzzy
 msgid "Reset all in selection"
 msgstr "Resetiraj sve u odabiru"
 
 #: src/gui_frontend/ui_components.rs:207
 #: src/gui_frontend/app_list_view/progress_actions.rs:116
+#, fuzzy
 msgid "Export selected apps progress"
 msgstr "Napredak izvoza odabranih aplikacija"
 
 #: src/gui_frontend/ui_components.rs:211
+#, fuzzy
 msgid "Import progress..."
 msgstr "Napredak uvoza..."
 
 #: src/gui_frontend/ui_components.rs:217
+#, fuzzy
 msgid "Appear in-game while managing"
 msgstr "Pojavi se u igri dok upravljaš"
 
 #: src/gui_frontend/ui_components.rs:223
+#, fuzzy
 msgid "Refresh app list"
 msgstr "Osvježi popis aplikacija"
 
 #: src/gui_frontend/ui_components.rs:227
+#, fuzzy
 msgid "Refresh achievement counts"
 msgstr "Osvježi broj postignuća"
 
 #: src/gui_frontend/ui_components.rs:230 src/gui_frontend/ui_components.rs:471
+#, fuzzy
 msgid "About"
 msgstr "O nama"
 
 #: src/gui_frontend/ui_components.rs:234
+#, fuzzy
 msgid "Change Steam folder…"
 msgstr "Promijeni Steam mapu…"
 
 #: src/gui_frontend/ui_components.rs:241
+#, fuzzy
 msgid "Bulk process"
 msgstr "Masovni proces"
 
 #: src/gui_frontend/ui_components.rs:247
+#, fuzzy
 msgid "System"
 msgstr "Sustav"
 
 #: src/gui_frontend/ui_components.rs:248
+#, fuzzy
 msgid "Light"
 msgstr "Laki način"
 
 #: src/gui_frontend/ui_components.rs:249
+#, fuzzy
 msgid "Dark"
 msgstr "Tamni način"
 
 #: src/gui_frontend/ui_components.rs:258
+#, fuzzy
 msgid "Disable animations"
 msgstr "Onemogući animacije"
 
 #: src/gui_frontend/ui_components.rs:262
+#, fuzzy
 msgid "Appearance"
 msgstr "Izgled"
 
 #: src/gui_frontend/ui_components.rs:268
+#, fuzzy
 msgid "System default"
 msgstr "Sustavna zadana vrijednost"
 
 #: src/gui_frontend/ui_components.rs:271
+#, fuzzy
 msgid "Language"
 msgstr "Jezik"
 
 #: src/gui_frontend/ui_components.rs:388
+#, fuzzy
 msgid "Game default"
 msgstr "Zadana igra"
 
 #: src/gui_frontend/ui_components.rs:411
+#, fuzzy
 msgid "Refresh achievements & stats"
 msgstr "Osvježi postignuća i statistike"
 
 #: src/gui_frontend/ui_components.rs:415
+#, fuzzy
 msgid "Reset everything"
 msgstr "Resetiraj sve"
 
 #: src/gui_frontend/ui_components.rs:435
+#, fuzzy
 msgid "Achievement language"
 msgstr "Jezik postignuća"
 
 #: src/gui_frontend/ui_components.rs:440
+#, fuzzy
 msgid "Achievement order"
 msgstr "Redoslijed postignuća"
 
 #: src/gui_frontend/ui_components.rs:443 src/gui_frontend/ui_components.rs:465
+#, fuzzy
 msgid "Steam default"
 msgstr "Steam zadano"
 
 #: src/gui_frontend/ui_components.rs:444 src/gui_frontend/ui_components.rs:466
+#, fuzzy
 msgid "Alphabetically"
 msgstr "Abecednim redom"
 
 #: src/gui_frontend/ui_components.rs:445
+#, fuzzy
 msgid "Global percentage"
 msgstr "Globalni postotak"
 
 #: src/gui_frontend/ui_components.rs:446
+#, fuzzy
 msgid "Unlock date"
 msgstr "Datum otključavanja"
 
 #: src/gui_frontend/ui_components.rs:451
+#, fuzzy
 msgid "Achievement state"
 msgstr "Stanje postignuća"
 
 #: src/gui_frontend/ui_components.rs:454
+#, fuzzy
 msgid "All"
 msgstr "Sve"
 
 #: src/gui_frontend/ui_components.rs:455
 #: src/gui_frontend/achievement_view.rs:307
+#, fuzzy
 msgid "Locked"
 msgstr "Zaključano"
 
 #: src/gui_frontend/ui_components.rs:456
 #: src/gui_frontend/achievement_view.rs:305
+#, fuzzy
 msgid "Unlocked"
 msgstr "Otključano"
 
 #: src/gui_frontend/ui_components.rs:462
+#, fuzzy
 msgid "Stat order"
 msgstr "Statistička narudžba"
 
@@ -163,6 +197,7 @@ msgstr "Statistička narudžba"
 #: src/gui_frontend/dialogs.rs:185 src/gui_frontend/dialogs.rs:233
 #: src/gui_frontend/unlock_scheduler.rs:214
 #: src/gui_frontend/app_list_view/progress_actions.rs:43
+#, fuzzy
 msgid "OK"
 msgstr "U redu"
 
@@ -170,14 +205,17 @@ msgstr "U redu"
 #: src/gui_frontend/profile_view/mod.rs:587
 #: src/gui_frontend/app_list_view/progress_actions.rs:424
 #: src/gui_frontend/app_list_view/refresh_actions.rs:471
+#, fuzzy
 msgid "Cancel"
 msgstr "Otkaži"
 
 #: src/gui_frontend/dialogs.rs:284
+#, fuzzy
 msgid "<b>No Steam installations were found on your system.</b>"
 msgstr "<b>Na vašem sustavu nisu pronađene nikakve instalacije Steama.</b>"
 
 #: src/gui_frontend/dialogs.rs:286
+#, fuzzy
 msgid ""
 "SamRewritten couldn't find Steam in any of the standard locations. If you "
 "haven't installed Steam yet, please install it through your distribution's "
@@ -188,10 +226,12 @@ msgstr ""
 "službenog repozitorija ili trgovine aplikacija vaše distribucije."
 
 #: src/gui_frontend/dialogs.rs:288
+#, fuzzy
 msgid "<b>Already have Steam installed?</b>"
 msgstr "<b>Već imate instaliran Steam?</b>"
 
 #: src/gui_frontend/dialogs.rs:290
+#, fuzzy
 msgid ""
 "If you've installed Steam in a custom location, you can point SamRewritten "
 "to it using environment variables. Please check the <a href=\"https://github."
@@ -204,18 +244,22 @@ msgstr ""
 "upute ili da prijavite svoj problem."
 
 #: src/gui_frontend/dialogs.rs:295
+#, fuzzy
 msgid "No compatible version of Steam found"
 msgstr "Nije pronađena kompatibilna verzija Steama"
 
 #: src/gui_frontend/dialogs.rs:331
+#, fuzzy
 msgid "    (Steam is running here)"
 msgstr "    (Steam ovdje radi)"
 
 #: src/gui_frontend/dialogs.rs:333
+#, fuzzy
 msgid "    (Steam not running here)"
 msgstr "    (Steam ovdje ne radi)"
 
 #: src/gui_frontend/dialogs.rs:356
+#, fuzzy
 msgid ""
 "SamRewritten found more than one Steam installation. The one Steam is "
 "currently running from is preselected, the others won't work unless you "
@@ -226,6 +270,7 @@ msgstr ""
 "raditi osim ako prvo ne pokrenete Steam iz njih."
 
 #: src/gui_frontend/dialogs.rs:361
+#, fuzzy
 msgid ""
 "You'll be asked again next launch. To skip this for good, set the "
 "<tt>SAM_STEAM_INSTALL_ROOT</tt> environment variable to the install you "
@@ -238,18 +283,22 @@ msgstr ""
 "SamRewritten?tab=readme-ov-file#environment-variables\">README</a>."
 
 #: src/gui_frontend/dialogs.rs:377 src/gui_frontend/dialogs.rs:426
+#, fuzzy
 msgid "Choose a Steam installation"
 msgstr "Odaberite instalaciju Steama"
 
 #: src/gui_frontend/dialogs.rs:389 src/gui_frontend/dialogs.rs:553
+#, fuzzy
 msgid "Quit"
 msgstr "Prestani"
 
 #: src/gui_frontend/dialogs.rs:390 src/gui_frontend/dialogs.rs:466
+#, fuzzy
 msgid "Use this installation"
 msgstr "Koristite ovu instalaciju"
 
 #: src/gui_frontend/dialogs.rs:543
+#, fuzzy
 msgid ""
 "This is the sandboxed <b>Snap</b> version of SamRewritten, so it needs your "
 "permission to read your Steam files. Pick your Steam folder once: a system "
@@ -268,22 +317,27 @@ msgstr ""
 "Flatpaka, molimo vas da umjesto toga upotrijebite AppImage."
 
 #: src/gui_frontend/dialogs.rs:550 src/gui_frontend/dialogs.rs:589
+#, fuzzy
 msgid "Connect to Steam"
 msgstr "Poveži se sa Steamom"
 
 #: src/gui_frontend/dialogs.rs:554 src/gui_frontend/dialogs.rs:620
+#, fuzzy
 msgid "Choose a folder…"
 msgstr "Odaberite mapu…"
 
 #: src/gui_frontend/dialogs.rs:555 src/gui_frontend/dialogs.rs:637
+#, fuzzy
 msgid "Use Snap Steam"
 msgstr "Koristite Snap Steam"
 
 #: src/gui_frontend/dialogs.rs:691
+#, fuzzy
 msgid "Steam folder not usable"
 msgstr "Steam mapa nije upotrebljiva"
 
 #: src/gui_frontend/dialogs.rs:699
+#, fuzzy
 msgid ""
 "SamRewritten couldn't read <tt>steamclient.so</tt> in the folder you "
 "selected. Pick the <b>Steam</b> directory — the one containing a "
@@ -296,312 +350,387 @@ msgstr ""
 "AppImage."
 
 #: src/gui_frontend/dialogs.rs:707
+#, fuzzy
 msgid "Choose again"
 msgstr "Odaberi ponovno"
 
 #: src/gui_frontend/dialogs.rs:865
+#, fuzzy
 msgid "Select your Steam folder"
 msgstr "Odaberite svoju Steam mapu"
 
 #: src/gui_frontend/app_view.rs:68
+#, fuzzy
 msgid "Achievements:"
 msgstr "Postignuća:"
 
 #: src/gui_frontend/app_view.rs:82
+#, fuzzy
 msgid "Stats:"
 msgstr "Statistika:"
 
 #: src/gui_frontend/app_view.rs:96
+#, fuzzy
 msgid "Last playtime:"
 msgstr "Zadnje vrijeme igranja:"
 
 #: src/gui_frontend/app_view.rs:110
+#, fuzzy
 msgid "Type:"
 msgstr "Vrsta:"
 
 #: src/gui_frontend/app_view.rs:124
+#, fuzzy
 msgid "Developer:"
 msgstr "Programer:"
 
 #: src/gui_frontend/app_view.rs:141
+#, fuzzy
 msgid "Metacritic:"
 msgstr "Metacritic:"
 
 #: src/gui_frontend/app_view.rs:155
+#, fuzzy
 msgid "Failed to load app."
 msgstr "Neuspjelo učitavanje aplikacije."
 
 #: src/gui_frontend/app_view.rs:161
+#, fuzzy
 msgid "No entries found."
 msgstr "Nije pronađen nijedan unos."
 
 #: src/gui_frontend/app_view.rs:178
+#, fuzzy
 msgid "Achievements"
 msgstr "Postignuća"
 
 #: src/gui_frontend/app_view.rs:181
+#, fuzzy
 msgid "Stats"
 msgstr "Statistika"
 
 #: src/gui_frontend/stat_view.rs:180
+#, fuzzy
 msgid "Increment only"
 msgstr "Samo povećanje"
 
 #: src/gui_frontend/stat_view.rs:185
+#, fuzzy
 msgid "This statistic is protected."
 msgstr "Ova statistika je zaštićena."
 
 #: src/gui_frontend/achievement_view.rs:271
+#, fuzzy
 msgid "No achievements match the current filters"
 msgstr "Nema postignuća koja odgovaraju trenutačnim filtrima"
 
 #: src/gui_frontend/achievement_view.rs:282
+#, fuzzy
 msgid "Show all achievements"
 msgstr "Prikaži sva postignuća"
 
 #: src/gui_frontend/achievement_view.rs:301
+#, fuzzy
 msgid "Search: “{search}”"
 msgstr "Pretraži: \"{search}\""
 
 #: src/gui_frontend/achievement_view.rs:309
+#, fuzzy
 msgid "Showing: {state}"
 msgstr "Prikazuje: {state}"
 
 #: src/gui_frontend/achievement_automatic_view.rs:40
+#, fuzzy
 msgid "Stop and go back"
 msgstr "Stoj i vrati se"
 
 #: src/gui_frontend/achievement_manual_view/mod.rs:58
+#, fuzzy
 msgid "No achievements staged"
 msgstr "Nema insceniranih postignuća"
 
 #: src/gui_frontend/achievement_manual_view/mod.rs:59
+#, fuzzy
 msgid "{count} staged"
 msgstr "{count} postavljeno"
 
 #: src/gui_frontend/achievement_manual_view/mod.rs:97
+#, fuzzy
 msgid "Already at or above target ({progress})"
 msgstr "Već je na ili iznad cilja ({progress})"
 
 #: src/gui_frontend/achievement_manual_view/mod.rs:103
+#, fuzzy
 msgid "Auto-fill {count} achievement(s) ({progress})"
 msgstr "Automatsko popunjavanje {count} postignuća ({progress})"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:50
+#, fuzzy
 msgid "Instant"
 msgstr "Odmah"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:53
+#, fuzzy
 msgid "Stage"
 msgstr "Pripremite"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:57
+#, fuzzy
 msgid "Copy user"
 msgstr "Kopiraj korisnika"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:75
+#, fuzzy
 msgid "Auto-fill"
 msgstr "Automatsko popunjavanje"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:78
+#, fuzzy
 msgid "Configuration"
 msgstr "Konfiguracija"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:104
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:48
+#, fuzzy
 msgid "Start"
 msgstr "Počni"
 
 #: src/gui_frontend/achievement_manual_view/header.rs:109
+#, fuzzy
 msgid "Changes apply instantly"
 msgstr "Promjene stupaju na snagu odmah"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:63
+#, fuzzy
 msgid "Count"
 msgstr "Ukupno"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:65
+#, fuzzy
 msgid "Percent"
 msgstr "Postotak"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:99
+#, fuzzy
 msgid "minutes (0 = instant)"
 msgstr "minute (0 = trenutačno)"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:108
+#, fuzzy
 msgid "Even"
 msgstr "Čak"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:112
+#, fuzzy
 msgid "Random"
 msgstr "Nasumičan"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:132
+#, fuzzy
 msgid "Target"
 msgstr "Cilj"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:136
+#, fuzzy
 msgid "Spread over"
 msgstr "Rasprostrto"
 
 #: src/gui_frontend/achievement_manual_view/config_popover.rs:140
+#, fuzzy
 msgid "Spacing"
 msgstr "Razmak"
 
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:38
 #: src/gui_frontend/achievement_manual_view/copy_mode.rs:238
+#, fuzzy
 msgid "Choose a friend to copy timing from"
 msgstr "Odaberi prijatelja čije ćeš vrijeme kopirati"
 
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:46
+#, fuzzy
 msgid "Advanced"
 msgstr "Napredno"
 
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:68
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:89
+#, fuzzy
 msgid "minutes"
 msgstr "minute"
 
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:103
+#, fuzzy
 msgid "Max gap"
 msgstr "Maksimalni razmak"
 
 #: src/gui_frontend/achievement_manual_view/copy_controls.rs:105
+#, fuzzy
 msgid "First delay"
 msgstr "Prvo kašnjenje"
 
 #: src/gui_frontend/achievement_manual_view/copy_mode.rs:105
+#, fuzzy
 msgid "No friend loaded"
 msgstr "Nema priključenih prijatelja"
 
 #: src/gui_frontend/achievement_manual_view/copy_mode.rs:115
+#, fuzzy
 msgid "{count} achievements over {time}"
 msgstr "{count} postignuća tijekom {time}"
 
 #: src/gui_frontend/friend_picker.rs:76
+#, fuzzy
 msgid "Private"
 msgstr "Privatno"
 
 #: src/gui_frontend/friend_picker.rs:98
+#, fuzzy
 msgid "Copy timing from a friend"
 msgstr "Kopiraj vremensko određivanje od prijatelja"
 
 #: src/gui_frontend/friend_picker.rs:202
+#, fuzzy
 msgid "Use the pasted SteamID64"
 msgstr "Koristite zalijepljeni SteamID64"
 
 #: src/gui_frontend/friend_picker.rs:497
+#, fuzzy
 msgid "This profile is private"
 msgstr "Ovaj profil je privatan"
 
 #: src/gui_frontend/friend_picker.rs:499
+#, fuzzy
 msgid "Couldn't load this user"
 msgstr "Nije moguće učitati ovog korisnika"
 
 #: src/gui_frontend/friend_picker.rs:511
+#, fuzzy
 msgid "Search friends or paste a SteamID64"
 msgstr "Pretraži prijatelje ili zalijepi SteamID64"
 
 #: src/gui_frontend/friend_picker.rs:598
+#, fuzzy
 msgid "Clear selected user"
 msgstr "Očisti odabrane korisnike"
 
 #: src/gui_frontend/app_list_view/mod.rs:442
+#, fuzzy
 msgid "SamRewritten could not connect to Steam. Is it running?"
 msgstr "SamRewritten se nije mogao povezati sa Steamom. Radi li?"
 
 #: src/gui_frontend/app_list_view/mod.rs:447
+#, fuzzy
 msgid "Try again"
 msgstr "Pokušaj ponovno"
 
 #: src/gui_frontend/app_list_view/mod.rs:464
 #: src/gui_frontend/app_list_view/mod.rs:1770
+#, fuzzy
 msgid "Name or AppId (Ctrl+K)"
 msgstr "Naziv ili AppId (Ctrl+K)"
 
 #: src/gui_frontend/app_list_view/mod.rs:499
+#, fuzzy
 msgid "Show or hide the sidebar"
 msgstr "Prikaži ili sakrij bočnu traku"
 
 #: src/gui_frontend/app_list_view/mod.rs:1765
+#, fuzzy
 msgid "Achievement or stat..."
 msgstr "Postignuće ili statistika..."
 
 #: src/gui_frontend/app_list_view/mod.rs:1892
 #: src/gui_frontend/app_list_view/settings_bindings.rs:328
+#, fuzzy
 msgid "Could not change the in-game setting"
 msgstr "Nije bilo moguće promijeniti postavku unutar igre"
 
 #: src/gui_frontend/app_list_view/mod.rs:1894
 #: src/gui_frontend/app_list_view/settings_bindings.rs:329
+#, fuzzy
 msgid "The change could not be applied. Restart SamRewritten and try again."
 msgstr ""
 "Promjena nije mogla biti primijenjena. Ponovno pokrenite SamRewritten i "
 "pokušajte ponovno."
 
 #: src/gui_frontend/app_list_view/sidebar.rs:57
+#, fuzzy
 msgid "Hide with no achievements"
 msgstr "Skrij bez postignuća"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:63
+#, fuzzy
 msgid "Hide at 100%"
 msgstr "Skrij na 100%"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:69
+#, fuzzy
 msgid "Hide at 0%"
 msgstr "Sakrij pri 0%"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:75
+#, fuzzy
 msgid "Hide never launched"
 msgstr "Hide nikada nije pokrenut"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:81
+#, fuzzy
 msgid "Only currently idling"
 msgstr "Trenutno samo stoji"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:87
+#, fuzzy
 msgid "Hide hidden in Steam"
 msgstr "Sakrij skriveno na Steamu"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:93
+#, fuzzy
 msgid "Show junk"
 msgstr "Prikaži smeće"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:107
+#, fuzzy
 msgid "App ID"
 msgstr "AppID"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:112
+#, fuzzy
 msgid "Name"
 msgstr "Ime"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:117
+#, fuzzy
 msgid "Last played"
 msgstr "Posljednji put igrano"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:122
+#, fuzzy
 msgid "Playtime"
 msgstr "Vrijeme za igru"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:127
+#, fuzzy
 msgid "Completion"
 msgstr "Završetak"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:132
+#, fuzzy
 msgid "Achievements left"
 msgstr "Postignuća preostala"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:180
+#, fuzzy
 msgid "Filters on a search term, which SamRewritten cannot reproduce exactly."
 msgstr ""
 "Filtri na pojam za pretraživanje koje SamRewritten ne može točno "
 "reproducirati."
 
 #: src/gui_frontend/app_list_view/sidebar.rs:183
+#, fuzzy
 msgid "Uses a Steam filter SamRewritten cannot reproduce exactly."
 msgstr "Koristi Steam filter koji SamRewritten ne može točno reproducirati."
 
 #: src/gui_frontend/app_list_view/sidebar.rs:186
+#, fuzzy
 msgid ""
 "Needs information from Steam that could not be read. Refresh to try again."
 msgstr ""
@@ -609,6 +738,7 @@ msgstr ""
 "da biste ponovno pokušali."
 
 #: src/gui_frontend/app_list_view/sidebar.rs:189
+#, fuzzy
 msgid ""
 "Needs your friends' games, which Steam can only tell us when it is online."
 msgstr ""
@@ -616,111 +746,137 @@ msgstr ""
 "online."
 
 #: src/gui_frontend/app_list_view/sidebar.rs:198
+#, fuzzy
 msgid "Favorites"
 msgstr "Favoriti"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:225
+#, fuzzy
 msgid "View profile"
 msgstr "Pogledaj profil"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:280
 #: src/gui_frontend/profile_view/mod.rs:484
+#, fuzzy
 msgid "Steam user"
 msgstr "Steam korisnik"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:300
+#, fuzzy
 msgid "Steam is offline. What needs its servers is turned off."
 msgstr ""
 "Steam je izvan mreže. Servisi kojima su potrebni njegovi poslužitelji su "
 "isključeni."
 
 #: src/gui_frontend/app_list_view/sidebar.rs:311
+#, fuzzy
 msgid "Fetching completion…"
 msgstr "Preuzimanje dovršetka…"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:317
+#, fuzzy
 msgid "Click to cancel"
 msgstr "Kliknite za otkazivanje"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:348
+#, fuzzy
 msgid "Filters"
 msgstr "Filtri"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:359
+#, fuzzy
 msgid "Steam collection"
 msgstr "Zbirka parne Steam"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:360
 #: src/gui_frontend/app_list_view/sidebar.rs:580
+#, fuzzy
 msgid "All games"
 msgstr "Sve igre"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:442
+#, fuzzy
 msgid "Sort by"
 msgstr "Sortiraj po"
 
 #: src/gui_frontend/app_list_view/sidebar.rs:505
+#, fuzzy
 msgid "Reset filters"
 msgstr "Resetiraj filtre"
 
 #: src/gui_frontend/profile_view/mod.rs:71
+#, fuzzy
 msgid "Games in library"
 msgstr "Igre u knjižnici"
 
 #: src/gui_frontend/profile_view/mod.rs:75
+#, fuzzy
 msgid "Achievements unlocked"
 msgstr "Postignuća otključana"
 
 #: src/gui_frontend/profile_view/mod.rs:79
+#, fuzzy
 msgid "Average completion"
 msgstr "Prosječno dovršenje"
 
 #: src/gui_frontend/profile_view/mod.rs:83
+#, fuzzy
 msgid "Perfect games"
 msgstr "Savršene igre"
 
 #: src/gui_frontend/profile_view/mod.rs:87
+#, fuzzy
 msgid "Time played"
 msgstr "Vrijeme igranja"
 
 #: src/gui_frontend/profile_view/mod.rs:184
+#, fuzzy
 msgid "never played"
 msgstr "nikad nije igrao"
 
 #: src/gui_frontend/profile_view/mod.rs:186
+#, fuzzy
 msgid "{minutes} minute(s) played, ever"
 msgstr "{minutes} minuta odigranih, ukupno"
 
 #: src/gui_frontend/profile_view/mod.rs:190
+#, fuzzy
 msgid "nothing else was unlocked for this game outside this moment"
 msgstr "Ništa drugo se u ovoj igri nije otključavalo osim ovog trenutka"
 
 #: src/gui_frontend/profile_view/mod.rs:193
+#, fuzzy
 msgid "the rest of your unlocks in this game came at other times"
 msgstr "ostala otključavanja u ovoj igri su se dogodila u druga vremena"
 
 #: src/gui_frontend/profile_view/mod.rs:196
+#, fuzzy
 msgid "at the very start of this game's history, ordinary unlocks after it"
 msgstr "na samom početku povijesti ove igre, obična se otključava nakon toga"
 
 #: src/gui_frontend/profile_view/mod.rs:264
 #: src/gui_frontend/profile_view/mod.rs:288
+#, fuzzy
 msgid "No unlocks yet."
 msgstr "Još nema otključavanja."
 
 #: src/gui_frontend/profile_view/mod.rs:292
+#, fuzzy
 msgid "{total} unlocked since {since}."
 msgstr "{total} otključano od {since}."
 
 #: src/gui_frontend/profile_view/mod.rs:296
+#, fuzzy
 msgid "{year} in the last year, {total} since {since}."
 msgstr "{year} u posljednjih {year} godina, {total} od {since}."
 
 #: src/gui_frontend/profile_view/mod.rs:301
+#, fuzzy
 msgid "{count} in {year}, {total} since {since}."
 msgstr "{count} u {year}, {total} od {since}."
 
 #: src/gui_frontend/profile_view/mod.rs:563
+#, fuzzy
 msgid ""
 "Rescan for up-to-date numbers if you also use Steam on another computer."
 msgstr ""
@@ -729,30 +885,37 @@ msgstr ""
 
 #: src/gui_frontend/profile_view/mod.rs:576
 #: src/gui_frontend/profile_view/mod.rs:905
+#, fuzzy
 msgid "Read all my games"
 msgstr "Pročitaj sve moje igre"
 
 #: src/gui_frontend/profile_view/mod.rs:647
+#, fuzzy
 msgid "Year to show"
 msgstr "Godina za pokazivanje"
 
 #: src/gui_frontend/profile_view/mod.rs:662
+#, fuzzy
 msgid "Everything here looks like ordinary play."
 msgstr "Sve ovdje izgleda kao obična igra."
 
 #: src/gui_frontend/profile_view/mod.rs:706
+#, fuzzy
 msgid "Unlock activity"
 msgstr "Otključavanje aktivnosti"
 
 #: src/gui_frontend/profile_view/mod.rs:724
+#, fuzzy
 msgid "Completion over time"
 msgstr "Završetak tijekom vremena"
 
 #: src/gui_frontend/profile_view/mod.rs:730
+#, fuzzy
 msgid "Irregular activity history"
 msgstr "Nepravilna povijest aktivnosti"
 
 #: src/gui_frontend/profile_view/mod.rs:733
+#, fuzzy
 msgid ""
 "Anyone visiting your Steam profile sees when each achievement was unlocked. "
 "Listed here are the moments that do not look like ordinary play."
@@ -761,14 +924,17 @@ msgstr ""
 "Ovdje su navedeni trenuci koji ne izgledaju kao obično igranje."
 
 #: src/gui_frontend/profile_view/mod.rs:880
+#, fuzzy
 msgid "{hours} h"
 msgstr "{hours} sat(ovi)"
 
 #: src/gui_frontend/profile_view/mod.rs:903
+#, fuzzy
 msgid "Rescan now"
 msgstr "Ponovno skeniraj sada"
 
 #: src/gui_frontend/profile_view/mod.rs:919
+#, fuzzy
 msgid ""
 "Reading your games' achievements ({measured}/{total}). The activity and the "
 "runs below fill in as it goes."
@@ -777,6 +943,7 @@ msgstr ""
 "pokušaji ispod se popunjavaju kako napreduju."
 
 #: src/gui_frontend/profile_view/mod.rs:923
+#, fuzzy
 msgid ""
 "Only {measured} of your {total} games have been read from Steam, so the "
 "figures above cannot be totalled yet."
@@ -785,23 +952,28 @@ msgstr ""
 "navedene brojke još ne mogu zbrojiti."
 
 #: src/gui_frontend/profile_view/mod.rs:963
+#, fuzzy
 msgid "Waiting for Steam to say who is signed in."
 msgstr "Čekamo da Steam kaže tko je prijavljen."
 
 #: src/gui_frontend/profile_view/mod.rs:971
+#, fuzzy
 msgid "Reading your unlock history…"
 msgstr "Čitam vašu povijest otključavanja…"
 
 #: src/gui_frontend/profile_view/mod.rs:1027
 #: src/gui_frontend/profile_view/mod.rs:1032
+#, fuzzy
 msgid "Your unlock history could not be read."
 msgstr "Vaša povijest otključavanja nije mogla biti očitana."
 
 #: src/gui_frontend/profile_view/mod.rs:1138
+#, fuzzy
 msgid "No completion to plot yet."
 msgstr "Još nema dovršetka radnje."
 
 #: src/gui_frontend/profile_view/mod.rs:1140
+#, fuzzy
 msgid ""
 "Averaged over the games you have started, so it dips when you start a new "
 "one. Now at {percent}%."
@@ -810,6 +982,7 @@ msgstr ""
 "Trenutno na {percent}%."
 
 #: src/gui_frontend/profile_view/mod.rs:1149
+#, fuzzy
 msgid ""
 "The activity below is missing {count} game(s). Restart Steam to get them "
 "back."
@@ -818,14 +991,17 @@ msgstr ""
 "biste ih vratili."
 
 #: src/gui_frontend/profile_view/mod.rs:1168
+#, fuzzy
 msgid "Select these {games} games"
 msgstr "Odaberite ove {games} igre"
 
 #: src/gui_frontend/profile_view/mod.rs:1186
+#, fuzzy
 msgid "{count} achievements across {games} games"
 msgstr "{count} postignuća u {games} igrama"
 
 #: src/gui_frontend/profile_view/mod.rs:1189
+#, fuzzy
 msgid "{when} — one game after another, in a single sitting"
 msgstr "{when} — jednu igru za drugom, u jednom sjedenju"
 
@@ -834,135 +1010,167 @@ msgstr "{when} — jednu igru za drugom, u jednom sjedenju"
 #: src/gui_frontend/app_list_view/progress_actions.rs:377
 #: src/gui_frontend/app_list_view/progress_actions.rs:399
 #: src/gui_frontend/app_list_view/progress_actions.rs:488
+#, fuzzy
 msgid "App {id}"
 msgstr "Aplikacija {id}"
 
 #: src/gui_frontend/profile_view/mod.rs:1204
+#, fuzzy
 msgid "Open {app}"
 msgstr "Otvori {app}"
 
 #: src/gui_frontend/profile_view/mod.rs:1218
+#, fuzzy
 msgid "{when}, all in the same second"
 msgstr "{when}, sve u istoj sekundi"
 
 #: src/gui_frontend/profile_view/mod.rs:1220
+#, fuzzy
 msgid "{when}, inside {span} second(s)"
 msgstr "{when}, unutar {span} sekundi"
 
 #: src/gui_frontend/profile_view/mod.rs:1225
+#, fuzzy
 msgid "{count} achievements in {app}"
 msgstr "{count} postignuća u {app}"
 
 #: src/gui_frontend/profile_view/mod.rs:1228
+#, fuzzy
 msgid "{timing} — {reading}"
 msgstr "{timing} — {reading}"
 
 #: src/gui_frontend/profile_view/mod.rs:1240
+#, fuzzy
 msgid "… and {count} more that stand out less."
 msgstr "… i {count} više koji se manje ističu."
 
 #: src/gui_frontend/profile_view/mod.rs:1256
+#, fuzzy
 msgid "Last full scan on {date}."
 msgstr "Zadnje potpuno skeniranje dana {date}."
 
 #: src/gui_frontend/profile_view/mod.rs:1261
+#, fuzzy
 msgid "Steam last refreshed these figures on {date}."
 msgstr "Steam je posljednji put osvježio ove brojke {date}."
 
 #: src/gui_frontend/profile_view/mod.rs:1264
+#, fuzzy
 msgid "How old these figures are is unknown."
 msgstr "Nije poznato koliko su ove figure stare."
 
 #: src/gui_frontend/profile_view/heatmap.rs:30
+#, fuzzy
 msgid "Jan"
 msgstr "Siječanj"
 
 #: src/gui_frontend/profile_view/heatmap.rs:31
+#, fuzzy
 msgid "Feb"
 msgstr "Veljača"
 
 #: src/gui_frontend/profile_view/heatmap.rs:32
+#, fuzzy
 msgid "Mar"
 msgstr "Ožujak"
 
 #: src/gui_frontend/profile_view/heatmap.rs:33
+#, fuzzy
 msgid "Apr"
 msgstr "Travanj"
 
 #: src/gui_frontend/profile_view/heatmap.rs:34
+#, fuzzy
 msgid "May"
 msgstr "Svibanj"
 
 #: src/gui_frontend/profile_view/heatmap.rs:35
+#, fuzzy
 msgid "Jun"
 msgstr "Lipanj"
 
 #: src/gui_frontend/profile_view/heatmap.rs:36
+#, fuzzy
 msgid "Jul"
 msgstr "Srpanj"
 
 #: src/gui_frontend/profile_view/heatmap.rs:37
+#, fuzzy
 msgid "Aug"
 msgstr "Kolovoz"
 
 #: src/gui_frontend/profile_view/heatmap.rs:38
+#, fuzzy
 msgid "Sep"
 msgstr "Rujan"
 
 #: src/gui_frontend/profile_view/heatmap.rs:39
+#, fuzzy
 msgid "Oct"
 msgstr "Listopad"
 
 #: src/gui_frontend/profile_view/heatmap.rs:40
+#, fuzzy
 msgid "Nov"
 msgstr "Studeni"
 
 #: src/gui_frontend/profile_view/heatmap.rs:41
+#, fuzzy
 msgid "Dec"
 msgstr "Prosinac"
 
 #: src/gui_frontend/profile_view/heatmap.rs:397
+#, fuzzy
 msgid "No unlocks on {date}"
 msgstr "Nema otključavanja na {date}"
 
 #: src/gui_frontend/profile_view/heatmap.rs:398
+#, fuzzy
 msgid "{count} unlock(s) in {game} on {date}"
 msgstr "{count} otključavanja u {game} na {date}"
 
 #: src/gui_frontend/profile_view/heatmap.rs:403
+#, fuzzy
 msgid "{count} unlock(s) across {games} games on {date}"
 msgstr "{count} otključavanja u {games} igrama na {date}"
 
 #: src/gui_frontend/profile_view/heatmap.rs:408
+#, fuzzy
 msgid "{count} unlock(s) on {date}"
 msgstr "{count} otključavanja na {date}"
 
 #: src/gui_frontend/profile_view/completion_graph.rs:287
-#, no-c-format
+#, fuzzy, no-c-format
 msgid "{percent}% average on {date}"
 msgstr "{percent}% prosječno na {date}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:71
+#, fuzzy
 msgid "What SamRewritten changed"
 msgstr "Što je promijenio SamRewritten"
 
 #: src/gui_frontend/profile_view/journal_section.rs:74
+#, fuzzy
 msgid "Keep a history of what SamRewritten changes"
 msgstr "Vodite evidenciju o tome koje promjene donosi SamRewritten"
 
 #: src/gui_frontend/profile_view/journal_section.rs:82
+#, fuzzy
 msgid "Delete this history"
 msgstr "Izbriši ovu povijest"
 
 #: src/gui_frontend/profile_view/journal_section.rs:90
+#, fuzzy
 msgid "More"
 msgstr "Više"
 
 #: src/gui_frontend/profile_view/journal_section.rs:109
+#, fuzzy
 msgid "Show more"
 msgstr "Prikaži više"
 
 #: src/gui_frontend/profile_view/journal_section.rs:268
+#, fuzzy
 msgid ""
 "Nothing recorded yet. From now on, every change made here lands in this list."
 msgstr ""
@@ -970,6 +1178,7 @@ msgstr ""
 "završava na ovom popisu."
 
 #: src/gui_frontend/profile_view/journal_section.rs:271
+#, fuzzy
 msgid ""
 "Off. Switch it on and SamRewritten will keep a list of the changes it makes, "
 "so you can undo them."
@@ -978,98 +1187,121 @@ msgstr ""
 "kako bi ih mogao poništiti."
 
 #: src/gui_frontend/profile_view/journal_section.rs:297
+#, fuzzy
 msgid "{count} older change(s) not shown"
 msgstr "{count} starije promjene nisu prikazane"
 
 #: src/gui_frontend/profile_view/journal_section.rs:389
 #: src/gui_frontend/profile_view/journal_section.rs:483
+#, fuzzy
 msgid "Undone"
 msgstr "Nedovršeno"
 
 #: src/gui_frontend/profile_view/journal_section.rs:400
+#, fuzzy
 msgid "and {count} more"
 msgstr "i {count} više"
 
 #: src/gui_frontend/profile_view/journal_section.rs:419
 #: src/gui_frontend/profile_view/journal_section.rs:593
+#, fuzzy
 msgid "Undo"
 msgstr "Poništi"
 
 #: src/gui_frontend/profile_view/journal_section.rs:433
+#, fuzzy
 msgid "{count} games"
 msgstr "{count} igara"
 
 #: src/gui_frontend/profile_view/journal_section.rs:451
+#, fuzzy
 msgid "Unlocked {count} achievement(s) in {app}"
 msgstr "Otključano {count} postignuća u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:453
+#, fuzzy
 msgid "Locked {count} achievement(s) in {app}"
 msgstr "Zaključano {count} postignuća u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:455
+#, fuzzy
 msgid "Changed {count} achievement(s) in {app}"
 msgstr "Promijenjeno je {count} postignuća u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:463
+#, fuzzy
 msgid "Changed {count} stat(s) in {app}"
 msgstr "Promijenjeno je {count} stat(ovi) u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:464
+#, fuzzy
 msgid "Reset {app}"
 msgstr "Resetiraj {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:465
+#, fuzzy
 msgid "Unlocked everything in {app}"
 msgstr "Otključano sve u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:466
+#, fuzzy
 msgid "Wrote a file's progress into {app}"
 msgstr "Zapisao je napredak datoteke u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:467
+#, fuzzy
 msgid "Changed {count} thing(s) in {app}"
 msgstr "Promijenio/la je {count} stavku(e) u {app}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:480
+#, fuzzy
 msgid "an undo"
 msgstr "poništi"
 
 #: src/gui_frontend/profile_view/journal_section.rs:485
+#, fuzzy
 msgid "partly undone"
 msgstr "djelomično poništeno"
 
 #: src/gui_frontend/profile_view/journal_section.rs:487
+#, fuzzy
 msgid "cannot be undone from here"
 msgstr "odavde se ne može poništiti"
 
 #: src/gui_frontend/profile_view/journal_section.rs:489
+#, fuzzy
 msgid "another Steam account"
 msgstr "drugi Steam račun"
 
 #: src/gui_frontend/profile_view/journal_section.rs:498
+#, fuzzy
 msgid "{name} — unlocked"
 msgstr "{name} — otključano"
 
 #: src/gui_frontend/profile_view/journal_section.rs:501
+#, fuzzy
 msgid "{name} — locked"
 msgstr "{name} — zaključano"
 
 #: src/gui_frontend/profile_view/journal_section.rs:504
 #: src/gui_frontend/profile_view/journal_section.rs:509
+#, fuzzy
 msgid "{name} — was {value}"
 msgstr "{name} — bilo je {value}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:513
 #: src/gui_frontend/profile_view/journal_section.rs:517
+#, fuzzy
 msgid "{name} — {before} to {after}"
 msgstr "{name} — {before} do {after}"
 
 #: src/gui_frontend/profile_view/journal_section.rs:536
+#, fuzzy
 msgid "Delete this history?"
 msgstr "Izbrisati ovu povijest?"
 
 #: src/gui_frontend/profile_view/journal_section.rs:537
+#, fuzzy
 msgid ""
 "The list is emptied for good. Nothing is put back. Whatever was changed in "
 "your games stays changed."
@@ -1078,89 +1310,110 @@ msgstr ""
 "igrama ostaje promijenjeno."
 
 #: src/gui_frontend/profile_view/journal_section.rs:538
+#, fuzzy
 msgid "Delete"
 msgstr "Izbriši"
 
 #: src/gui_frontend/profile_view/journal_section.rs:589
+#, fuzzy
 msgid "Undo this change?"
 msgstr "Poništi ovu promjenu?"
 
 #: src/gui_frontend/profile_view/journal_section.rs:590
+#, fuzzy
 msgid "{count} change(s) in {app} will be put back the way they were."
 msgstr "{count} promjena(e) u {app} bit će vraćena(e) na prethodno stanje."
 
 #: src/gui_frontend/profile_view/journal_section.rs:757
+#, fuzzy
 msgid "{count} change(s) were put back. These could not:"
 msgstr "{count} promjene su vraćene. Ove nisu mogle:"
 
 #: src/gui_frontend/profile_view/journal_section.rs:760
+#, fuzzy
 msgid "An unexpected failure occurred while putting this back:"
 msgstr "Došlo je do neočekivanog kvara pri vraćanju ovoga:"
 
 #: src/gui_frontend/profile_view/journal_section.rs:764
+#, fuzzy
 msgid "Undo incomplete"
 msgstr "Poništi nedovršeno"
 
 #: src/gui_frontend/app_list_view/settings_bindings.rs:159
+#, fuzzy
 msgid "The new language will be applied the next time you start SamRewritten."
 msgstr "Novi jezik primijenit će se sljedeći put kad pokrenete SamRewritten."
 
 #: src/gui_frontend/app_list_view/settings_bindings.rs:169
+#, fuzzy
 msgid "Language changed"
 msgstr "Jezik se promijenio"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:150
 #: src/gui_frontend/app_list_view/bulk_actions.rs:174
+#, fuzzy
 msgid "Unlocking {done} / {total} app(s)…"
 msgstr "Otključavanje {done} / {total} aplikacija…"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:207
+#, fuzzy
 msgid "every achievement unlocked"
 msgstr "svako postignuće otključano"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:240
+#, fuzzy
 msgid "Unlock incomplete"
 msgstr "Otključavanje nepotpuno"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:241
+#, fuzzy
 msgid "Failed to unlock achievements for the following apps:"
 msgstr "Nije uspjelo otključati postignuća za sljedeće aplikacije:"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:323
 #: src/gui_frontend/app_list_view/bulk_actions.rs:350
+#, fuzzy
 msgid "Locking {done} / {total} app(s)…"
 msgstr "Zaključavanje {done} / {total} aplikacija…"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:375
+#, fuzzy
 msgid "every achievement and stat reset"
 msgstr "svako postignuće i statistika su resetirani"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:414
+#, fuzzy
 msgid "Reset incomplete"
 msgstr "Ponovno pokretanje nepotpuno"
 
 #: src/gui_frontend/app_list_view/bulk_actions.rs:415
+#, fuzzy
 msgid "The following apps were left as they were:"
 msgstr "Sljedeće aplikacije ostavljene su nepromijenjene:"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:158
 #: src/gui_frontend/app_list_view/progress_actions.rs:181
+#, fuzzy
 msgid "Exporting {done} / {total} app(s)…"
 msgstr "Izvoz aplikacija {done} / {total}…"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:247
+#, fuzzy
 msgid "Export complete"
 msgstr "Izvoz dovršen"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:248
+#, fuzzy
 msgid "Exported {count} app(s) to {path}"
 msgstr "Izvezeno {count} aplikacija u {path}"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:258
+#, fuzzy
 msgid "Export partially complete"
 msgstr "Izvoz djelomično dovršen"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:259
+#, fuzzy
 msgid ""
 "Wrote {path}\n"
 "\n"
@@ -1171,41 +1424,50 @@ msgstr ""
 "Neuspjelo čitanje podataka za ove aplikacije:"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:266
+#, fuzzy
 msgid "Export failed"
 msgstr "Izvoz je propao"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:302
+#, fuzzy
 msgid "Import progress"
 msgstr "Napredak uvoza"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:338
 #: src/gui_frontend/app_list_view/progress_actions.rs:351
 #: src/gui_frontend/app_list_view/progress_actions.rs:361
+#, fuzzy
 msgid "Import failed"
 msgstr "Uvoz je propao"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:339
+#, fuzzy
 msgid "Could not read file: {error}"
 msgstr "Nije moguće pročitati datoteku: {error}"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:352
+#, fuzzy
 msgid "Could not parse file: {error}"
 msgstr "Nije moguće parzirati datoteku: {error}"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:362
+#, fuzzy
 msgid "Unsupported format version: {found} (this build expects {expected})"
 msgstr "Nepodržana verzija formata: {found} (ova izrada očekuje {expected})"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:388
 #: src/gui_frontend/app_list_view/progress_actions.rs:445
+#, fuzzy
 msgid "Nothing to import"
 msgstr "Nema ništa za uvoziti"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:389
+#, fuzzy
 msgid "None of the apps in the file are in your current library."
 msgstr "Nijedna od aplikacija u datoteci nije u vašoj trenutačnoj biblioteci."
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:409
+#, fuzzy
 msgid ""
 "{list}\n"
 "... and {count} more"
@@ -1214,10 +1476,12 @@ msgstr ""
 " i {count} više"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:418
+#, fuzzy
 msgid "Some apps contain protected fields."
 msgstr "Neke aplikacije sadrže zaštićena polja."
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:420
+#, fuzzy
 msgid ""
 "The following apps contain fields that may not be importable. Proceed at "
 "your own risk.\n"
@@ -1230,31 +1494,38 @@ msgstr ""
 "{list}"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:425
+#, fuzzy
 msgid "Skip these apps"
 msgstr "Preskoči ove aplikacije"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:426
+#, fuzzy
 msgid "Proceed anyway"
 msgstr "Prođi dalje"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:446
+#, fuzzy
 msgid "All remaining apps were skipped."
 msgstr "Sve preostale aplikacije su preskočene."
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:474
 #: src/gui_frontend/app_list_view/progress_actions.rs:507
+#, fuzzy
 msgid "Importing {done} / {total} app(s)…"
 msgstr "Uvozi {done} / {total} aplikacija…"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:552
+#, fuzzy
 msgid "achievements and stats written from a file"
 msgstr "postignuća i statistike napisane iz datoteke"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:607
+#, fuzzy
 msgid "Applied {achievements} achievement(s) and {stats} stat(s)."
 msgstr "Primijenio je {achievements} postignuće(a) i {stats} statistiku(e)."
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:612
+#, fuzzy
 msgid ""
 "\n"
 "Skipped {count} protected field(s)."
@@ -1263,6 +1534,7 @@ msgstr ""
 "Preskočeno {count} zaštićenih polja."
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:618
+#, fuzzy
 msgid ""
 "\n"
 "Skipped {count} unwriteable stat(s) (out of range or increment-only)."
@@ -1271,6 +1543,7 @@ msgstr ""
 "Preskočeno {count} nepisivih stat(s) (izvan raspona ili samo za povećanje)."
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:626
+#, fuzzy
 msgid ""
 "Would succeed if you reset stats first:\n"
 "{list}"
@@ -1279,6 +1552,7 @@ msgstr ""
 "{list}"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:632
+#, fuzzy
 msgid ""
 "Skipped (not in your library):\n"
 "{list}"
@@ -1287,6 +1561,7 @@ msgstr ""
 "{list}"
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:637
+#, fuzzy
 msgid ""
 "Errors:\n"
 "{list}"
@@ -1296,27 +1571,32 @@ msgstr ""
 
 #: src/gui_frontend/app_list_view/progress_actions.rs:642
 #: src/gui_frontend/app_list_view/progress_actions.rs:644
+#, fuzzy
 msgid "Import complete"
 msgstr "Uvoz dovršen"
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:111
+#, fuzzy
 msgid "Downloading the app list, allow up to 5 minutes on a slow connection..."
 msgstr ""
 "Preuzimanje popisa aplikacija, na sporijoj vezi može potrajati do 5 minuta..."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:156
+#, fuzzy
 msgid "No apps found on your account. Search for App Id to get started."
 msgstr ""
 "Na vašem računu nisu pronađene aplikacije. Potražite App Id da biste "
 "započeli."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:173
+#, fuzzy
 msgid "No results. Check for spelling mistakes or try typing an App Id."
 msgstr ""
 "Nema rezultata. Provjerite imate li pravopisnih pogrešaka ili pokušajte "
 "upisati App Id."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:183
+#, fuzzy
 msgid ""
 "Failed to load library. Check your internet connection. Search for App Id to "
 "get started."
@@ -1325,42 +1605,51 @@ msgstr ""
 "Potražite App Id da biste započeli."
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:469
+#, fuzzy
 msgid "Reset Everything"
 msgstr "Resetiraj sve"
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:470
+#, fuzzy
 msgid "This will reset all achievements and stats for this app. Are you sure?"
 msgstr ""
 "Ovo će resetirati sva postignuća i statistike ove aplikacije. Jeste li "
 "sigurni?"
 
 #: src/gui_frontend/app_list_view/refresh_actions.rs:471
+#, fuzzy
 msgid "Sure, reset"
 msgstr "Naravno, resetiraj"
 
 #: src/gui_frontend/widgets/steam_app_card.rs:112
+#, fuzzy
 msgid "Idle"
 msgstr "U mirovanju"
 
 #: src/gui_frontend/widgets/steam_app_card.rs:136
+#, fuzzy
 msgid "Manage"
 msgstr "Upravljaj"
 
 #: src/gui_frontend/widgets/steam_app_card.rs:155
+#, fuzzy
 msgid "Manage this app in a new window"
 msgstr "Upravljajte ovom aplikacijom u novom prozoru"
 
 #: src/gui_frontend/widgets/achievement_row.rs:265
 #: src/gui_frontend/widgets/achievement_row.rs:270
+#, fuzzy
 msgid "This achievement is protected."
 msgstr "Ovo postignuće je zaštićeno."
 
 #: src/gui_frontend/widgets/achievement_row.rs:285
+#, fuzzy
 msgid "Click to stage this achievement; click again to remove."
 msgstr ""
 "Kliknite da biste postigli ovo postignuće; kliknite ponovno da biste ga "
 "uklonili."
 
 #: src/gui_frontend/widgets/achievement_row.rs:295
+#, fuzzy
 msgid "Already unlocked."
 msgstr "Već je otključano."
